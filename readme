@@ -1,0 +1,6 @@
+Aplicacion java springboot
+se mapeo la respuesta y se ignora lo que no se necesita
+se consume con resttemplate
+con respuesta centralizada generica para el front
+lo puse como post por si se decide variar la cantidad de usuarios para traer
+y posibles futuras implementaciones
